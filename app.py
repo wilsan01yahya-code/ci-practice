@@ -1,6 +1,3 @@
-import pytest
-from app import add, divide
-
 def add(a, b):
     return a + b
 

@@ -1,7 +1,8 @@
+
 import pytest
 
 from app import add, divide
-import os
+
 
 def add(a, b):
     return a + c
